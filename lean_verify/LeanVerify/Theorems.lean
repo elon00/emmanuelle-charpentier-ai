@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms emmanuelle_charpentier_ai_curve_price_nonzero
+#print axioms emmanuelle_charpentier_ai_unauthorized_disburse_rejected
+#print axioms emmanuelle_charpentier_ai_over_reserve_disburse_rejected
+#print axioms emmanuelle_charpentier_ai_disburse_conserves_reserve
+end LeanVerify
